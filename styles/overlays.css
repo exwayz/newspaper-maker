@@ -1,0 +1,134 @@
+.selection-box {
+  pointer-events: none;
+  z-index: 50;
+}
+
+.selection-handle {
+  z-index: 51;
+}
+
+.snap-line {
+  z-index: 45;
+  pointer-events: none;
+}
+
+.grid-overlay {
+  z-index: 10;
+  pointer-events: none;
+}
+
+/* ========== Page Rendered Component Styles ========== */
+
+.page {
+  font-family: 'Libre Baskerville', Georgia, serif;
+  color: #111;
+  --text-primary: #111;
+  --text-secondary: #444;
+  --text-muted: #888;
+  --border: #ccc;
+  --border-strong: #111;
+  --surface-1: #f0ebe0;
+}
+
+/* Masthead */
+.page .masthead {
+  text-align: center;
+}
+
+/* Headline */
+.page .headline {
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+/* Image / Hero */
+.page .hero {
+  position: relative;
+  overflow: hidden;
+}
+
+.page .hero img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Article body text */
+.page .article p {
+  margin-bottom: 0.9em;
+  text-align: justify;
+  hyphens: auto;
+}
+
+.page .article p:last-child {
+  margin-bottom: 0;
+}
+
+/* Drop cap */
+.page .has-dropcap p {
+  text-align: justify;
+}
+
+/* Pull quote — styled like weeklyreport pull-quote */
+.page .pull-quote {
+  border-left: 3px solid var(--text-primary);
+  padding-left: 1rem;
+  margin: 1rem 0;
+  font-family: 'Playfair Display SC', serif;
+  font-style: italic;
+  font-size: 17px;
+  line-height: 1.45;
+  color: var(--text-primary);
+}
+
+.page .pull-quote cite {
+  display: block;
+  margin-top: 8px;
+  font-size: 0.7em;
+  font-style: normal;
+  color: var(--text-muted);
+  font-family: 'Libre Baskerville', serif;
+}
+
+/* Sidebar */
+.page .sidebar {
+  background: var(--surface-1);
+  border-left: 3px solid #8b0000;
+  padding: 12px;
+  font-family: 'Libre Baskerville', serif;
+  font-size: 13px;
+  color: #333;
+  line-height: 1.5;
+}
+
+/* Section label — centered between rules */
+.page .section-label {
+  text-align: center;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 6px 0;
+}
+
+/* Page number */
+.page .page-number {
+  text-align: center;
+}
+
+/* Footer */
+.page .newspaper-footer {
+  text-align: center;
+}
+
+/* Advertisement placeholder */
+.page .advertisement {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 60px;
+  color: #999;
+  font-family: sans-serif;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}

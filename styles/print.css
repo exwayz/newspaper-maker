@@ -1,0 +1,28 @@
+@media print {
+  body {
+    background: white !important;
+    padding: 0 !important;
+  }
+  .toolbar, .library, .inspector, .statusbar,
+  .grid-overlay, .selection-box, .selection-handle,
+  .snap-line, .toast-container {
+    display: none !important;
+  }
+  #app {
+    display: block !important;
+  }
+  .canvas-area {
+    overflow: visible !important;
+    background: white !important;
+  }
+  .canvas-wrapper {
+    transform: none !important;
+    padding: 0 !important;
+  }
+  .page {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    page-break-after: always;
+  }
+}
